@@ -9,10 +9,10 @@ last_name: Liu
 contact_note: >
   Email is the best way to reach me.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Shutian Liu (柳舒恬) is a Ph.D. candidate in Economics and Public Policy at Imperial College Business School, advised by Franco Sassi, Verena Zuber, and Pietro Biroli. Her research is in health economics and genoeconomics, with a focus on how early-life environments shape the link between genetic predispositions and health, behaviour, and human capital outcomes.
+  Shutian Liu (柳舒恬) is a health economist and statistician with a PhD from Imperial College London.
 footer_text: >
   &copy; Shutian Liu. Built with <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> and the <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme. Hosted on <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-keywords: Shutian Liu, 柳舒恬, health economics, genoeconomics, applied microeconomics, polygenic index, gene-environment interaction, Imperial College London, Imperial College Business School, Franco Sassi, Verena Zuber, Pietro Biroli
+keywords: Shutian Liu, 柳舒恬, health economics, statistics, Imperial College London
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 📚 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
